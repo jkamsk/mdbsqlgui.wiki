@@ -18,5 +18,5 @@ Features: please see change.log file for current state of features
 - direct editing data in tables
 - table management with templates support
 
-![Base view](]https://s32.postimg.org/4m5cof329/mdbsqlgui_6.png)
+![Base view](https://s32.postimg.org/4m5cof329/mdbsqlgui_6.png)
 
